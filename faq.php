@@ -4,11 +4,11 @@
  * Includes: FAQPage Schema Markup for Google Rich Results
  */
 
-// ── FAQ DATA ──────────────────────────────────────────────────────────────────
+//  FAQ DATA 
 // All FAQs are stored here. To add a new one, copy a block and fill it in.
 // Categories: attachment, awards, accommodation, road_safety, general
 $faqs = [
-    // ── INDUSTRIAL ATTACHMENT ─────────────────────────────────────────────────
+    // INDUSTRIAL ATTACHMENT 
     [
         "category"       => "attachment",
         "category_label" => "Industrial Attachment",
@@ -70,7 +70,7 @@ $faqs = [
         "answer"         => "Yes, international students enrolled in recognised institutions may apply for attachment. International applicants are required to provide proof of valid student status, a valid passport, and any relevant study or work permits required under Kenyan immigration law. We advise international students to begin the application process early to allow time for any documentation processes."
     ],
 
-    // ── ACCOMMODATION ─────────────────────────────────────────────────────────
+    // ACCOMMODATION 
     [
         "category"       => "accommodation",
         "category_label" => "Accommodation",
@@ -96,7 +96,7 @@ $faqs = [
         "answer"         => "Yes. Our accommodation facilities are located in secure environments and provide essential amenities to support students during their attachment period. Specific facilities may vary depending on room type and availability."
     ],
 
-    // ── LOGISTICS & SUPPLY CHAIN CONSULTING ──────────────────────────────────────
+    // LOGISTICS & SUPPLY CHAIN CONSULTING 
     [
         "category"       => "logistics",
         "category_label" => "Logistics & Supply Chain Consulting",
@@ -116,7 +116,7 @@ $faqs = [
         "answer"         => "You can contact us through our Contact Us page, email, or phone. Our team will discuss your requirements and prepare a customised consultancy proposal and quotation based on your needs."
     ],
 
-    // ── EA TRANSPORT AWARDS ───────────────────────────────────────────────────
+    //  EA TRANSPORT AWARDS
     [
         "category"       => "awards",
         "category_label" => "EA Transport Awards",
@@ -142,7 +142,7 @@ $faqs = [
         "answer"         => "The date and venue for the upcoming gala will be announced on our website and social media channels. We recommend subscribing to our newsletter or following our pages to receive updates as soon as they are published."
     ],
 
-    // ── ROAD SAFETY CLUBS ─────────────────────────────────────────────────────
+    //  ROAD SAFETY CLUBS
     [
         "category"       => "road_safety",
         "category_label" => "Road Safety Clubs",
@@ -163,7 +163,7 @@ $faqs = [
         "answer"         => "Mfano Bora Africa currently coordinates more than 500 active Road Safety Clubs across schools and communities in Kenya, making it one of the largest road safety education networks in the region."
     ],
 
-    // ── GENERAL / ORGANISATION ────────────────────────────────────────────────
+    //  GENERAL / ORGANISATION 
     [
         "category"       => "general",
         "category_label" => "General",
@@ -196,7 +196,7 @@ $faqs = [
     ],
 ];
 
-// ── BUILD SCHEMA MARKUP (JSON-LD for Google) ──────────────────────────────────
+//  BUILD SCHEMA MARKUP (JSON-LD for Google) 
 // This is the structured data that Google reads to show FAQ rich results
 $schema_items = [];
 foreach ($faqs as $faq) {
@@ -216,14 +216,14 @@ $schema = [
 ];
 $schema_json = json_encode($schema, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
-// ── GROUP FAQs BY CATEGORY ────────────────────────────────────────────────────
+//  GROUP FAQs BY CATEGORY 
 $grouped = [];
 foreach ($faqs as $faq) {
     $grouped[$faq["category"]]["label"]    = $faq["category_label"];
     $grouped[$faq["category"]]["items"][]  = $faq;
 }
 
-// ── CATEGORY ICONS ────────────────────────────────────────────────────────────
+//  CATEGORY ICONS 
 /*
 $icons = [
     "attachment"    => "🎓",
@@ -266,7 +266,7 @@ $icons = [
             line-height: 1.7;
         }
 
-        /* ── HEADER ── */
+        /* HEADER */
         .page-header {
             background: linear-gradient(135deg, #121212 0%, #1F1F1F 100%);
             color: #fff;
@@ -285,7 +285,7 @@ $icons = [
             margin: 0 auto 24px;
         }
 
-        /* ── SEARCH BAR ── */
+        /* SEARCH BAR  */
         .search-wrap {
             max-width: 520px;
             margin: 0 auto;
@@ -309,14 +309,14 @@ $icons = [
             opacity: 0.5;
         }
 
-        /* ── LAYOUT ── */
+        /*  LAYOUT  */
         .container {
             max-width: 860px;
             margin: 0 auto;
             padding: 40px 20px 60px;
         }
 
-        /* ── CATEGORY DROPDOWN ── */
+        /*  CATEGORY DROPDOWN  */
         .category-filter {
             margin-bottom: 30px;
         }
@@ -338,7 +338,7 @@ $icons = [
             border-color: #FF6B00;
         }
 
-        /* ── CATEGORY TABS ── */
+        /*  CATEGORY TABS  */
         /*
         .tabs {
             display: flex;
@@ -363,7 +363,7 @@ $icons = [
         }
         */
 
-        /* ── CATEGORY SECTION ── */
+        /*  CATEGORY SECTION  */
         .faq-section { margin-bottom: 40px; }
         .category-heading {
             font-size: 1.35rem;
@@ -377,7 +377,7 @@ $icons = [
             gap: 8px;
         }
 
-        /* ── ACCORDION ── */
+        /*  ACCORDION  */
         .faq-item {
             background: #1F4E79;
             border-radius: 10px;
@@ -422,7 +422,7 @@ $icons = [
         }
         .faq-item.open .faq-answer { display: block; }
 
-        /* ── NO RESULTS ── */
+        /*  NO RESULTS  */
         .no-results {
             display: none;
             text-align: center;
@@ -431,7 +431,7 @@ $icons = [
             font-size: 1rem;
         }
 
-        /* ── CONTACT CTA ── */
+        /*  CONTACT CTA  */
         .cta-box {
             background: linear-gradient(135deg, #121212, #1F1F1F);
             color: #fff;
@@ -462,7 +462,7 @@ $icons = [
 </head>
 <body>
 
-<!-- ── PAGE HEADER ── -->
+<!--  PAGE HEADER  -->
 <div class="page-header">
     <h1>Frequently Asked Questions</h1>
     <p>Everything you need to know about our attachment programs, accommodation, awards and more.</p>
@@ -472,7 +472,7 @@ $icons = [
     </div>
 </div>
 
-<!-- ── MAIN CONTENT ── -->
+<!--  MAIN CONTENT  -->
 <div class="container">
 
     <!-- Category Filter Dropdown -->
@@ -519,14 +519,14 @@ $icons = [
     <!-- Contact CTA -->
     <div class="cta-box">
         <h3>Still have a question?</h3>
-        <p>Our team is happy to help. Reach out and we'll respond within 2 working days.</p>
+        <p>Our team is happy to help. Reach out and we'll respond within 24 hours.</p>
         <a href="/contact-us/">Contact Us</a>
     </div>
 
 </div>
 
 <script>
-    // ── ACCORDION ────────────────────────────────────────────────────────────
+    //  ACCORDION 
     function toggleFaq(btn) {
         const item = btn.closest('.faq-item');
         const isOpen = item.classList.contains('open');
@@ -536,7 +536,7 @@ $icons = [
         if (!isOpen) item.classList.add('open');
     }
 
-    // ── CATEGORY FILTER ──────────────────────────────────────────────────────
+    //  CATEGORY FILTER 
     function filterCategory(cat) {
 
         document.querySelectorAll('.faq-section').forEach(section => {
@@ -552,7 +552,7 @@ $icons = [
         document.getElementById('no-results').style.display = 'none';
     }
 
-    // ── LIVE SEARCH ──────────────────────────────────────────────────────────
+    //  LIVE SEARCH 
     document.getElementById('faq-search').addEventListener('input', function () {
         const query = this.value.trim().toLowerCase();
         let anyVisible = false;
